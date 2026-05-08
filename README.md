@@ -59,9 +59,18 @@ s = V^2 / (2 * a)
 
 ## Generated Graphs
 
-1. Aircraft Mass vs Takeoff Distance
-2. Engine Thrust vs Takeoff Distance
-3. Wing Area vs Takeoff Velocity
+### Aircraft Mass vs Takeoff Distance
+
+![Weight Graph](images/weight_vs_distance.png)
+
+### Engine Thrust vs Takeoff Distance
+
+![Thrust Graph](images/thrust_vs_distance.png)
+
+### Wing Area vs Takeoff Velocity
+
+![Wing Area Graph](images/wingarea_vs_velocity.png)
+
 
 ---
 
